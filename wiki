@@ -1,0 +1,495 @@
+````markdown
+# Markdown Grundlagen – Vorlage zum Kopieren und Anpassen
+
+Dieses Dokument zeigt die wichtigsten Markdown-Bausteine.
+Du kannst mit **Strg + F** nach Themen suchen, z. B. nach:
+
+- Überschrift
+- Liste
+- Tabelle
+- Link
+- Bild
+- Code
+- R-Code
+- Zitat
+- Checkliste
+
+---
+
+# 1. Überschriften
+
+# Überschrift 1
+## Überschrift 2
+### Überschrift 3
+#### Überschrift 4
+##### Überschrift 5
+###### Überschrift 6
+
+---
+
+# 2. Normaler Text
+
+Das ist ein normaler Absatz.
+
+Ein neuer Absatz entsteht, wenn zwischen zwei Textblöcken eine Leerzeile steht.
+
+Das ist ein zweiter Absatz.
+
+---
+
+# 3. Fett, kursiv und durchgestrichen
+
+**Dieser Text ist fett.**
+
+*Dieser Text ist kursiv.*
+
+***Dieser Text ist fett und kursiv.***
+
+~~Dieser Text ist durchgestrichen.~~
+
+---
+
+# 4. Listen
+
+## Ungeordnete Liste
+
+- Punkt 1
+- Punkt 2
+- Punkt 3
+
+## Geordnete Liste
+
+1. Erster Schritt
+2. Zweiter Schritt
+3. Dritter Schritt
+
+## Verschachtelte Liste
+
+- Hauptpunkt
+  - Unterpunkt
+  - Unterpunkt
+- Nächster Hauptpunkt
+  1. Nummerierter Unterpunkt
+  2. Nummerierter Unterpunkt
+
+---
+
+# 5. Checklisten
+
+- [x] Aufgabe erledigt
+- [x] Datei erstellt
+- [ ] Aufgabe noch offen
+- [ ] Noch prüfen
+
+---
+
+# 6. Links
+
+[Google öffnen](https://www.google.com)
+
+[GitHub öffnen](https://github.com)
+
+Ein Link kann auch direkt geschrieben werden:
+
+https://www.google.com
+
+---
+
+# 7. Bilder
+
+![Alternativtext für das Bild](bilder/beispielbild.png)
+
+Beispiel mit Internetbild:
+
+![Markdown Logo](https://markdown-here.com/img/icon256.png)
+
+---
+
+# 8. Tabellen
+
+| Name | Alter | Stadt |
+|------|------:|-------|
+| Ali  | 20    | Berlin |
+| Sara | 22    | Köln |
+| Mia  | 19    | Hamburg |
+
+Hinweis:
+
+- `------` bedeutet normale Ausrichtung
+- `-----:` bedeutet rechtsbündig
+- `:----:` bedeutet zentriert
+
+| Links | Zentriert | Rechts |
+|:------|:---------:|-------:|
+| Text  | Text      | Text   |
+
+---
+
+# 9. Zitate
+
+> Das ist ein Zitat.
+
+> Das ist ein längeres Zitat.
+> Es kann über mehrere Zeilen gehen.
+
+---
+
+# 10. Horizontale Linien
+
+---
+
+Oder:
+
+***
+
+Oder:
+
+___
+
+---
+
+# 11. Inline-Code
+
+Mit `print()` kann man in R etwas ausgeben.
+
+Die Variable `x` speichert einen Wert.
+
+---
+
+# 12. Codeblöcke allgemein
+
+```text
+Das ist ein einfacher Codeblock.
+Hier wird nichts ausgeführt.
+````
+
+---
+
+# 13. R-Codeblock
+
+```r
+x <- 5
+y <- 10
+
+x + y
+```
+
+---
+
+# 14. R-Code mit Kommentar
+
+```r
+# Das ist ein Kommentar
+# Kommentare werden nicht ausgeführt
+
+name <- "Okan"
+alter <- 30
+
+print(name)
+print(alter)
+```
+
+---
+
+# 15. R: Variablen
+
+```r
+zahl <- 10
+text <- "Hallo Welt"
+wahrheit <- TRUE
+
+print(zahl)
+print(text)
+print(wahrheit)
+```
+
+---
+
+# 16. R: Rechnen
+
+```r
+a <- 20
+b <- 5
+
+a + b
+a - b
+a * b
+a / b
+```
+
+---
+
+# 17. R: Vektoren
+
+```r
+noten <- c(1, 2, 3, 2, 4, 1)
+
+noten
+```
+
+---
+
+# 18. R: Einfache Statistik
+
+```r
+noten <- c(1, 2, 3, 2, 4, 1)
+
+mean(noten)     # Durchschnitt
+min(noten)      # kleinster Wert
+max(noten)      # größter Wert
+length(noten)   # Anzahl der Werte
+```
+
+---
+
+# 19. R: Tabelle erstellen
+
+```r
+namen <- c("Ali", "Sara", "Mia")
+alter <- c(20, 22, 19)
+
+daten <- data.frame(namen, alter)
+
+daten
+```
+
+---
+
+# 20. R: Balkendiagramm
+
+```r
+namen <- c("Ali", "Sara", "Mia")
+punkte <- c(10, 15, 8)
+
+barplot(punkte, names.arg = namen)
+```
+
+---
+
+# 21. R: Einfaches Liniendiagramm
+
+```r
+tage <- c(1, 2, 3, 4, 5)
+temperatur <- c(20, 22, 21, 25, 24)
+
+plot(tage, temperatur, type = "l")
+```
+
+---
+
+# 22. R Markdown: Text plus R-Code
+
+In R Markdown kann man normalen Text schreiben und R-Code einfügen.
+
+Beispiel:
+
+```r
+zahlen <- c(4, 6, 8, 10)
+mean(zahlen)
+```
+
+Der Durchschnitt wird automatisch berechnet.
+
+---
+
+# 23. R Markdown: Code nicht anzeigen
+
+Manchmal soll das Ergebnis sichtbar sein, aber nicht der Code.
+
+```{r echo=FALSE}
+x <- 5
+y <- 10
+x + y
+```
+
+---
+
+# 24. R Markdown: Ergebnis nicht anzeigen
+
+Manchmal soll der Code sichtbar sein, aber nicht das Ergebnis.
+
+```{r results='hide'}
+x <- 5
+y <- 10
+x + y
+```
+
+---
+
+# 25. R Markdown: Warnungen ausblenden
+
+```{r warning=FALSE}
+# Beispielcode
+```
+
+---
+
+# 26. R Markdown: Nachrichten ausblenden
+
+```{r message=FALSE}
+# Beispielcode
+```
+
+---
+
+# 27. R Markdown: Kompletter Chunk mit Optionen
+
+```{r echo=TRUE, warning=FALSE, message=FALSE}
+zahlen <- c(2, 4, 6, 8)
+mean(zahlen)
+```
+
+---
+
+# 28. Mathematische Formeln
+
+Inline-Formel:
+
+Die Fläche eines Rechtecks ist $A = a \cdot b$.
+
+Block-Formel:
+
+$$
+A = \pi \cdot r^2
+$$
+
+---
+
+# 29. Fußnoten
+
+Das ist ein Satz mit einer Fußnote.[^1]
+
+[^1]: Das ist die Erklärung zur Fußnote.
+
+---
+
+# 30. Aufgabenformat
+
+## Aufgabe 1: Überschriften üben
+
+Erstelle ein Markdown-Dokument mit:
+
+* einer Hauptüberschrift
+* zwei Unterüberschriften
+* drei Absätzen
+
+---
+
+## Aufgabe 2: Tabelle und R-Code
+
+Erstelle eine Tabelle mit fünf Personen und ihrem Alter.
+
+Berechne anschließend mit R den Altersdurchschnitt.
+
+```r
+alter <- c(20, 22, 19, 25, 21)
+
+mean(alter)
+```
+
+---
+
+# 31. Mini-Projekt-Vorlage
+
+# Titel des Projekts
+
+## Einleitung
+
+Beschreibe kurz, worum es in diesem Projekt geht.
+
+## Daten
+
+Die folgenden Daten werden verwendet:
+
+| Person | Punkte |
+| ------ | ------ |
+| Ali    | 10     |
+| Sara   | 15     |
+| Mia    | 8      |
+
+## Auswertung mit R
+
+```r
+personen <- c("Ali", "Sara", "Mia")
+punkte <- c(10, 15, 8)
+
+mean(punkte)
+max(punkte)
+min(punkte)
+```
+
+## Diagramm
+
+```r
+barplot(punkte, names.arg = personen)
+```
+
+## Fazit
+
+Schreibe hier dein Ergebnis in eigenen Worten.
+
+---
+
+# 32. Häufige Fehler
+
+## Fehler 1: Keine Leerzeile zwischen Absätzen
+
+Falsch:
+
+Das ist Absatz 1.
+Das ist Absatz 2.
+
+Besser:
+
+Das ist Absatz 1.
+
+Das ist Absatz 2.
+
+## Fehler 2: Liste ohne Leerzeichen
+
+Falsch:
+
+-Text
+
+Richtig:
+
+* Text
+
+## Fehler 3: Codeblock nicht geschlossen
+
+Falsch:
+
+````r
+x <- 5
+
+Richtig:
+
+```r
+x <- 5
+````
+
+---
+
+# 33. Kurze Merkhilfe
+
+| Element           | Markdown        |         |
+| ----------------- | --------------- | ------- |
+| Überschrift       | `# Titel`       |         |
+| Fett              | `**Text**`      |         |
+| Kursiv            | `*Text*`        |         |
+| Liste             | `- Punkt`       |         |
+| Nummerierte Liste | `1. Punkt`      |         |
+| Link              | `[Text](URL)`   |         |
+| Bild              | `![Text](Pfad)` |         |
+| Inline-Code       | `` `code` ``    |         |
+| Codeblock         | drei Backticks  |         |
+| Tabelle           | mit `           | `und`-` |
+
+---
+
+# Ende
+
+Dieses Dokument darf kopiert, verändert und erweitert werden.
+
+```
+```
